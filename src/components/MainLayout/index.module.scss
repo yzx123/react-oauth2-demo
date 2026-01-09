@@ -1,0 +1,17 @@
+.layout {
+  min-height: 100vh;
+}
+
+.header {
+  padding: 0px;
+  background: #ffffff;
+  border-bottom: 1px solid #e6e7e8;
+  position: sticky;
+  right: 0;
+  top: 0;
+  z-index: 1000;
+  height: 68px;
+  background-image: url("../../assets/clip-path-group.svg");
+  background-repeat: no-repeat;
+  background-position: right center;
+}

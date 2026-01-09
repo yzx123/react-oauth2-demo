@@ -1,0 +1,36 @@
+.custom-loading-modal-container {
+  min-height: 108px;
+  background-color: white;
+  padding: 32px;
+  border-radius: 2px;
+  width: 462px;
+}
+
+.loading-modal {
+  z-index: 9999;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background: 0;
+  text-align: center;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.backdrop {
+  width: 1000vw;
+  height: 1000vh;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  opacity: 0.4;
+  background-color: #27313c;
+  user-select: none;
+  pointer-events: auto;
+}

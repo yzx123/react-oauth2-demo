@@ -1,0 +1,54 @@
+#root {
+  width: 100%;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.login-page {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 40px;
+}
+
+.login-btn,
+.logout-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #2ea44f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.logout-btn {
+  background-color: #dc3545;
+}
+
+.user-info {
+  margin: 20px 0;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.user-info img {
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.user-info p {
+  margin: 8px 0;
+  font-size: 16px;
+}

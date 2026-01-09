@@ -1,0 +1,167 @@
+import { Product } from "@/module-product/type/Products";
+
+export const mockProducts: Product[] = [
+  {
+    id: "prod-001",
+    name: "Wireless Bluetooth Mouse",
+    price: 29.99,
+    description:
+      "Silent key design, 30-day battery life, compatible with Windows/Mac dual systems",
+    imageUrl: "https://picsum.photos/800/600?product=1",
+    categoryId: 1,
+    createTime: "2026-01-01T10:00:00Z",
+    updateTime: "2026-01-02T15:30:00Z",
+  },
+  {
+    id: "prod-002",
+    name: "Mechanical Blue Switch Keyboard",
+    price: 199.99,
+    description:
+      "104-key full-size, IP54 waterproof and dustproof, adjustable RGB backlight",
+    imageUrl: [
+      "https://picsum.photos/800/600?product=2-1",
+      "https://picsum.photos/800/600?product=2-2",
+    ],
+    categoryId: 1,
+    createTime: "2026-01-01T10:10:00Z",
+  },
+  {
+    id: "prod-003",
+    name: "27-inch 4K Monitor",
+    price: 1299.0,
+    description: "99% sRGB color gamut, 144Hz refresh rate, HDR10 supported",
+    imageUrl: "https://picsum.photos/800/600?product=3",
+    categoryId: "cat-2",
+    createTime: "2026-01-01T10:20:00Z",
+    updateTime: "2026-01-03T09:15:00Z",
+  },
+  {
+    id: "prod-004",
+    name: "Laptop Cooling Stand",
+    price: 45.5,
+    imageUrl: "https://picsum.photos/800/600?product=4",
+    categoryId: 3,
+    createTime: "2026-01-01T10:30:00Z",
+  },
+  {
+    id: "prod-005",
+    name: "Type-C Docking Station",
+    price: 89.9,
+    description: "7-in-1 ports (HDMI/USB3.0/PD charging), aluminum alloy shell",
+    imageUrl: [
+      "https://picsum.photos/800/600?product=5-1",
+      "https://picsum.photos/800/600?product=5-2",
+    ],
+    categoryId: "cat-2",
+    createTime: "2026-01-01T10:40:00Z",
+    updateTime: "2026-01-04T11:20:00Z",
+  },
+  {
+    id: "prod-006",
+    name: "Portable Power Bank 20000mAh",
+    price: 129.0,
+    description:
+      "Two-way fast charging, compatible with iOS/Android, built-in three cables (Type-C/Lightning/Micro)",
+    imageUrl: "https://picsum.photos/800/600?product=6",
+    categoryId: 4,
+    createTime: "2026-01-01T10:50:00Z",
+  },
+  {
+    id: "prod-007",
+    name: "Noise Cancelling Bluetooth Headphones",
+    price: 299.0,
+    imageUrl: [
+      "https://picsum.photos/800/600?product=7-1",
+      "https://picsum.photos/800/600?product=7-2",
+    ],
+    categoryId: 1,
+    createTime: "2026-01-01T11:00:00Z",
+    updateTime: "2026-01-05T14:40:00Z",
+  },
+  {
+    id: "prod-008",
+    name: "Desktop Storage Box",
+    price: 35.8,
+    description:
+      "Multi-layer partition design, ABS material, stackable and combinable",
+    imageUrl: "https://picsum.photos/800/600?product=8",
+    categoryId: 5,
+    createTime: "2026-01-01T11:10:00Z",
+  },
+  {
+    id: "prod-009",
+    name: "USB3.0 Data Cable",
+    price: 15.99,
+    imageUrl: "https://picsum.photos/800/600?product=9",
+    categoryId: "cat-4",
+    createTime: "2026-01-01T11:20:00Z",
+    updateTime: "2026-01-06T08:50:00Z",
+  },
+  {
+    id: "prod-010",
+    name: "1080P HD Webcam",
+    price: 149.0,
+    description:
+      "1080P resolution, auto-focus, built-in microphone, suitable for live streaming/video conferences",
+    imageUrl: [
+      "https://picsum.photos/800/600?product=10-1",
+      "https://picsum.photos/800/600?product=10-2",
+    ],
+    categoryId: 2,
+    createTime: "2026-01-01T11:30:00Z",
+  },
+  {
+    id: "prod-011",
+    name: "Gaming Headset with 7.1 Surround Sound",
+    price: 249.99,
+    description:
+      "7.1 virtual surround sound, noise-isolating earcups, RGB lighting, compatible with PC/console",
+    imageUrl: "https://picsum.photos/800/600?product=11",
+    categoryId: 1,
+    createTime: "2026-01-01T11:40:00Z",
+    updateTime: "2026-01-07T12:10:00Z",
+  },
+  {
+    id: "prod-012",
+    name: "Adjustable Phone Stand",
+    price: 22.3,
+    imageUrl: "https://picsum.photos/800/600?product=12",
+    categoryId: 5,
+    createTime: "2026-01-01T11:50:00Z",
+  },
+  {
+    id: "prod-013",
+    name: "1TB NVMe SSD",
+    price: 499.0,
+    description: "NVMe protocol, 3500MB/s read speed, 5-year warranty",
+    imageUrl: [
+      "https://picsum.photos/800/600?product=13-1",
+      "https://picsum.photos/800/600?product=13-2",
+    ],
+    categoryId: "cat-2",
+    createTime: "2026-01-01T12:00:00Z",
+    updateTime: "2026-01-08T16:30:00Z",
+  },
+  {
+    id: "prod-014",
+    name: "15W Wireless Charger",
+    price: 79.9,
+    description:
+      "15W fast charging, Qi-certified, supports simultaneous charging of phone/earbuds",
+    imageUrl: "https://picsum.photos/800/600?product=14",
+    categoryId: 4,
+    createTime: "2026-01-01T12:10:00Z",
+  },
+  {
+    id: "prod-015",
+    name: "Graphics Drawing Tablet",
+    price: 199.0,
+    imageUrl: [
+      "https://picsum.photos/800/600?product=15-1",
+      "https://picsum.photos/800/600?product=15-2",
+    ],
+    categoryId: "cat-5",
+    createTime: "2026-01-01T12:20:00Z",
+    updateTime: "2026-01-09T10:00:00Z",
+  },
+];

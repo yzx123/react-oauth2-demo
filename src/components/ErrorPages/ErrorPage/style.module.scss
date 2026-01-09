@@ -1,0 +1,28 @@
+.error-page {
+  height: 100dvh;
+  height: calc(100vh - 112px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .img-container {
+    position: relative;
+    box-sizing: border-box;
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    :global image {
+      width: 100%;
+      height: auto;
+      vertical-align: middle;
+    }
+    .error-code {
+      position: absolute;
+      font-size: 40px;
+      font-weight: 700;
+      right: 90px;
+      top: 65px;
+      color: white;
+    }
+  }
+}

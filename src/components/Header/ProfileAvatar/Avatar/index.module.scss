@@ -1,0 +1,10 @@
+.custom-avatar {
+  :global {
+    .ant-avatar-string {
+      display: flex;
+      align-items: center;
+      justify-self: center;
+      height: 28px;
+    }
+  }
+}
